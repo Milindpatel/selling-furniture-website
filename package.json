@@ -1,0 +1,10 @@
+{
+  "name": "furniture-mart",
+  "version": "2.0.0",
+  "description": "Furniture shop front-end: product grid with category filters and a shopping cart",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "ISC"
+}
